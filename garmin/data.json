@@ -4539,15 +4539,41 @@
       "restingHR": 42.0,
       "bodyBattery": {
         "high": 84,
-        "low": 19
+        "low": 18
       },
       "stress": {
-        "avg": 12
+        "avg": 29
       },
-      "steps": 61,
+      "steps": 6512,
       "trainingReadiness": {
         "score": 23,
         "level": "POOR"
+      }
+    },
+    "2026-12-03": {
+      "sleep": {
+        "score": null,
+        "durationH": null,
+        "deepH": null,
+        "remH": null,
+        "awakeH": null
+      },
+      "hrv": {
+        "lastNightAvg": null,
+        "status": null
+      },
+      "restingHR": 43.0,
+      "bodyBattery": {
+        "high": 69,
+        "low": 32
+      },
+      "stress": {
+        "avg": 9
+      },
+      "steps": 29,
+      "trainingReadiness": {
+        "score": null,
+        "level": null
       }
     }
   },
@@ -864103,5 +864129,5 @@
       "normPowerW": null
     }
   ],
-  "generated": "2026-12-02T07:03:23+00:00"
+  "generated": "2026-12-03T04:43:50+00:00"
 }
