@@ -4565,12 +4565,12 @@
       "restingHR": 42.0,
       "bodyBattery": {
         "high": 98,
-        "low": 32
+        "low": 20
       },
       "stress": {
-        "avg": 21
+        "avg": 26
       },
-      "steps": 5607,
+      "steps": 7615,
       "trainingReadiness": {
         "score": 66,
         "level": "MODERATE"
@@ -4578,28 +4578,54 @@
     },
     "2026-12-04": {
       "sleep": {
-        "score": null,
-        "durationH": null,
-        "deepH": null,
-        "remH": null,
-        "awakeH": null
+        "score": 51,
+        "durationH": 7.2,
+        "deepH": 1.0,
+        "remH": 1.6,
+        "awakeH": 1.9
       },
       "hrv": {
-        "lastNightAvg": null,
-        "status": null
+        "lastNightAvg": 91,
+        "status": "BALANCED"
       },
-      "restingHR": null,
+      "restingHR": 41.0,
       "bodyBattery": {
-        "high": null,
-        "low": null
+        "high": 90,
+        "low": 7
       },
       "stress": {
-        "avg": null
+        "avg": 34
       },
-      "steps": null,
+      "steps": 9479,
       "trainingReadiness": {
-        "score": null,
-        "level": null
+        "score": 43,
+        "level": "LOW"
+      }
+    },
+    "2026-12-05": {
+      "sleep": {
+        "score": 56,
+        "durationH": 8.4,
+        "deepH": 0.9,
+        "remH": 1.0,
+        "awakeH": 1.1
+      },
+      "hrv": {
+        "lastNightAvg": 87,
+        "status": "BALANCED"
+      },
+      "restingHR": 43.0,
+      "bodyBattery": {
+        "high": 88,
+        "low": 10
+      },
+      "stress": {
+        "avg": 12
+      },
+      "steps": 22,
+      "trainingReadiness": {
+        "score": 44,
+        "level": "LOW"
       }
     }
   },
@@ -864155,5 +864181,5 @@
       "normPowerW": null
     }
   ],
-  "generated": "2026-12-04T05:48:07+00:00"
+  "generated": "2026-12-05T14:06:08+00:00"
 }
