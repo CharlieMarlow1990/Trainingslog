@@ -4731,6 +4731,32 @@
         "score": null,
         "level": null
       }
+    },
+    "2026-12-10": {
+      "sleep": {
+        "score": null,
+        "durationH": null,
+        "deepH": null,
+        "remH": null,
+        "awakeH": null
+      },
+      "hrv": {
+        "lastNightAvg": null,
+        "status": null
+      },
+      "restingHR": null,
+      "bodyBattery": {
+        "high": null,
+        "low": null
+      },
+      "stress": {
+        "avg": null
+      },
+      "steps": null,
+      "trainingReadiness": {
+        "score": null,
+        "level": null
+      }
     }
   },
   "workouts": [
@@ -864285,5 +864311,5 @@
       "normPowerW": null
     }
   ],
-  "generated": "2026-12-09T18:44:53+00:00"
+  "generated": "2026-12-10T20:40:52+00:00"
 }
