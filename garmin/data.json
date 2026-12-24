@@ -5082,18 +5082,44 @@
         "lastNightAvg": 80,
         "status": "LOW"
       },
-      "restingHR": 44.0,
+      "restingHR": 43.0,
       "bodyBattery": {
-        "high": 81,
-        "low": 12
+        "high": 84,
+        "low": 11
       },
       "stress": {
-        "avg": 14
+        "avg": 31
       },
-      "steps": 107,
+      "steps": 5552,
       "trainingReadiness": {
         "score": 66,
         "level": "MODERATE"
+      }
+    },
+    "2026-12-24": {
+      "sleep": {
+        "score": 54,
+        "durationH": 5.2,
+        "deepH": 1.1,
+        "remH": 0.1,
+        "awakeH": 0.3
+      },
+      "hrv": {
+        "lastNightAvg": 69,
+        "status": "LOW"
+      },
+      "restingHR": 47.0,
+      "bodyBattery": {
+        "high": 50,
+        "low": 19
+      },
+      "stress": {
+        "avg": 34
+      },
+      "steps": 4759,
+      "trainingReadiness": {
+        "score": 46,
+        "level": "LOW"
       }
     }
   },
@@ -864649,5 +864675,5 @@
       "normPowerW": null
     }
   ],
-  "generated": "2026-12-23T12:03:44+00:00"
+  "generated": "2026-12-24T12:13:06+00:00"
 }
